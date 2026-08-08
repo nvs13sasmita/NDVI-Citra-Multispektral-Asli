@@ -1,0 +1,43 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+.venv/
+venv/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated NDVI outputs and data copies
+data/
+data - Copy/
+data - Copy (2)/
+
+*.csv
+*.CSV
+*.txt
+*.TXT
+*.png
+*.PNG
+*.tif
+*.TIF
+*.tiff
+*.TIFF
+
+# Specific generated files
+ndvi_red_percentage.txt
+test_metadata_pixel.csv
+test_ndvi_colormap.png

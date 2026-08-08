@@ -1,0 +1,1 @@
+# NDVI-Citra-Multispektral-Asli
